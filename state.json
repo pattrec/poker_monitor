@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-09",
+  "day": "2026-12-10",
   "levels": {
     "SALA PRINCIPAL | Texas|2/5": {
-      "mesas": 0,
+      "mesas": 1,
       "lista": 0
     },
     "SALA PRINCIPAL | Texas|5/10": {
@@ -14,5 +14,5 @@
       "lista": 0
     }
   },
-  "zero_streak": 2
+  "zero_streak": 0
 }
