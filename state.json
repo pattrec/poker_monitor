@@ -1,13 +1,13 @@
 {
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "levels": {
     "SALA PRINCIPAL | Texas|2/5": {
-      "mesas": 0,
-      "lista": 0
+      "mesas": 2,
+      "lista": 1
     },
     "SALA PRINCIPAL | Texas|5/10": {
       "mesas": 0,
-      "lista": 0
+      "lista": 1
     },
     "SALA PRINCIPAL | Texas|10/20": {
       "mesas": 0,
